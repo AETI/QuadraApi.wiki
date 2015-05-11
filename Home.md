@@ -151,6 +151,8 @@ When using the header `Accept application/xml` an example of the same single Qua
 ```
 
 #Data Fields
-The list of data fields returned vary by customer due to each customer's unique Account and Asset level user defined fields.   The fields returned from each of the four asset methods are exactly the same as columns shown in the four asset modules within Quadra: 
+The list of data fields returned vary by customer due to each customer's unique Account and Asset level user defined fields.   
+
+The fields returned from each of the four asset methods are exactly the same as columns shown in the four asset modules within Quadra: 
 
 ![Columns](https://cloud.githubusercontent.com/assets/217296/7567986/3e742ab2-f7ce-11e4-8024-af737f7d3a78.png)
