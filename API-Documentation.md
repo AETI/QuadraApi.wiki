@@ -7,22 +7,33 @@ When authentication is successful a token will be issued via json response:
 
 ```json
 {
-   "access_token":"abc123",
+   "access_token":"fake-token-d75e2fc1-7b7d-44d8-8c3f-e6c508be6bef",
    "token_type":"bearer",
    "expires_in":20
 }
 ```
 
+When authentication fails a json error will be returned.
+
 ###GET `api/items`
-Returns a full list of all Items and all Items columns available to the logged in user within Quadra.
+Returns a full list of all Quadra Items along with all available columns based on the authenticated user's client account.
 
 See [Results Data](#results-data) and [Data Fields](#data-fields) for more information on the returned data
 
 ###GET `api/otherexposures`
+Returns a full list of all Quadra Other Exposures along with all available columns based on the authenticated user's client account.
+
+See [Results Data](#results-data) and [Data Fields](#data-fields) for more information on the returned data
 
 ###GET `api/structures`
+Returns a full list of all Quadra Structures along with all available columns based on the authenticated user's client account.
+
+See [Results Data](#results-data) and [Data Fields](#data-fields) for more information on the returned data
 
 ###GET `api/vehicles`
+Returns a full list of all Quadra Vehicles along with all available columns based on the authenticated user's client account.
+
+See [Results Data](#results-data) and [Data Fields](#data-fields) for more information on the returned data
 
 
 #Authentication
