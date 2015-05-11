@@ -1,4 +1,4 @@
-##API Urls
+#API Urls
 ###POST `api/token`
 Post form encoded data in the form: 
 `grant_type=password&userName=jdoe@fake.net&password=abc123`
@@ -14,6 +14,7 @@ When authentication is successful a token will be issued via json response:
 ```
 
 ###GET `api/items`
+Returns a full list of all Items and all Items columns from Quadra, see [Results Data](#Results Data) and [Data Fields](#Data Fields) for more information on the returned data
 
 ###GET `api/otherexposures`
 
@@ -22,7 +23,7 @@ When authentication is successful a token will be issued via json response:
 ###GET `api/vehicles`
 
 
-##Authentication
+#Authentication
 
 The Quadra API uses OAuth 2.0 tokens for authentication.   To obtain an access token the following access flow is employed:  
 
@@ -31,7 +32,7 @@ The Quadra API uses OAuth 2.0 tokens for authentication.   To obtain an access t
 For more information on the OAuth 2.0 token process please [click here](http://oauthlib.readthedocs.org/en/latest/oauth2/grants/password.html)
 
 
-##Results Data
+#Results Data
 
 When using the header `Accept application/json` an example of a single item response is shown below:
 
@@ -136,7 +137,7 @@ When using the header `Accept application/xml` an example of the same single ite
 
 ```
 
-##Data Fields
+#Data Fields
 The exact list of data fields returned vary by customer due to each customer's unique Account and Asset level user defined fields.   The fields returned from each of the four asset methods are exactly the same as columns shown in the four asset modules within Quadra: 
 
 ![Columns](https://cloud.githubusercontent.com/assets/217296/7567986/3e742ab2-f7ce-11e4-8024-af737f7d3a78.png)
