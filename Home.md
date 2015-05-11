@@ -1,6 +1,6 @@
 #API Urls
 ###POST `api/token`
-Post form encoded data in the form: 
+Post form encoded data in the format: 
 `grant_type=password&userName=jdoe@fake.net&password=abc123`
 
 When authentication is successful a token will be issued via json response:
