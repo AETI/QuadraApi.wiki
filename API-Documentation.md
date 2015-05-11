@@ -16,7 +16,7 @@ When authentication is successful a token will be issued via json response:
 ###GET `api/items`
 Returns a full list of all Items and all Items columns available to the logged in user within Quadra.
 
-See [Results Data](#Results-Data) and [Data Fields](#Data-Fields) for more information on the returned data
+See [Results Data](#results-data) and [Data Fields](#data-fields) for more information on the returned data
 
 ###GET `api/otherexposures`
 
