@@ -9,7 +9,7 @@ When authentication is successful a token will be issued via json response:
 {
    "access_token":"fake-token-d75e2fc1-7b7d-44d8-8c3f-e6c508be6bef",
    "token_type":"bearer",
-   "expires_in":20
+   "expires_in":1199
 }
 ```
 
