@@ -47,7 +47,7 @@ For more information on the OAuth 2.0 token process please [click here](http://o
 
 #Results Data
 
-When using the header `Accept application/json` an example of a single item response is shown below:
+When using the header `Accept application/json` an example of a single Quadra Item response is shown below:
 
 ```json
 [ 
@@ -79,7 +79,7 @@ When using the header `Accept application/json` an example of a single item resp
 ]
 ```
 
-When using the header `Accept application/xml` an example of the same single item response is shown below:
+When using the header `Accept application/xml` an example of the same single Quadra Item response is shown below:
 
 ```xml
 
