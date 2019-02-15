@@ -1,5 +1,5 @@
-#API Urls
-###POST `api/token`
+# API Urls
+### POST `api/token`
 Post form encoded data in the format: 
 `grant_type=password&userName=jdoe@fake.net&password=abc123`
 
@@ -15,28 +15,28 @@ When authentication is successful a token will be issued via json response:
 
 When authentication fails a json error will be returned.
 
-###GET `api/items`
+### GET `api/items`
 Returns a full list of all Quadra Items along with all available columns based on the authenticated user's client account.
 
 See [Results Data](#results-data) and [Data Fields](#data-fields) for more information on the returned data
 
-###GET `api/otherexposures`
+### GET `api/otherexposures`
 Returns a full list of all Quadra Other Exposures along with all available columns based on the authenticated user's client account.
 
 See [Results Data](#results-data) and [Data Fields](#data-fields) for more information on the returned data
 
-###GET `api/structures`
+### GET `api/structures`
 Returns a full list of all Quadra Structures along with all available columns based on the authenticated user's client account.
 
 See [Results Data](#results-data) and [Data Fields](#data-fields) for more information on the returned data
 
-###GET `api/vehicles`
+### GET `api/vehicles`
 Returns a full list of all Quadra Vehicles along with all available columns based on the authenticated user's client account.
 
 See [Results Data](#results-data) and [Data Fields](#data-fields) for more information on the returned data
 
 
-#Authentication
+# Authentication
 
 The Quadra API uses OAuth 2.0 tokens for authentication.   To obtain an access token the following access flow is employed:  
 
@@ -45,7 +45,7 @@ The Quadra API uses OAuth 2.0 tokens for authentication.   To obtain an access t
 For more information on the OAuth 2.0 token process please [click here](http://oauthlib.readthedocs.org/en/latest/oauth2/grants/password.html)
 
 
-#Results Data
+# Results Data
 
 When using the header `Accept application/json` an example of a single Quadra Item response is shown below:
 
@@ -150,7 +150,7 @@ When using the header `Accept application/xml` an example of the same single Qua
 
 ```
 
-#Data Fields
+# Data Fields
 The list of data fields returned vary by customer due to each customer's unique Account and Asset level user defined fields.   
 
 The fields returned from each of the four asset methods are exactly the same as columns shown in the four asset modules within Quadra: 
