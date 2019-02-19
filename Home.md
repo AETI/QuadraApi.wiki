@@ -13,7 +13,13 @@ When authentication is successful a token will be issued via json response:
 }
 ```
 
-When authentication fails a json error will be returned.
+When authentication fails a json error will be returned.   If the account you attempt to authenticate with has [2 factor authentication](https://quadra.aeti-inc.com/webhelp/#t=YourAccount%2FSecurity%2FTwo-Factor_Authent.htm) enabled, api authentication will fail with the message:
+
+```json
+{
+  "error": "invalid_grant"
+}
+```
 
 ### GET `api/items`
 Returns a full list of all Quadra Items along with all available columns based on the authenticated user's client account.
