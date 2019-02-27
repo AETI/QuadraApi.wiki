@@ -17,7 +17,7 @@ When authentication fails a json error will be returned.   If the account you at
 
 ```json
 {
-  "error": "invalid_grant"
+  "error": "The user requires two factor verification."
 }
 ```
 
